@@ -4,7 +4,7 @@
 
 # Hi, I'm Pritam Kumar 👋
 
-### AI/ML Developer · Python Developer · B.Tech CSE
+### AI/ML Engineer · Python Developer · B.Tech CSE
 
 I build practical software and machine-learning projects, and I enjoy exploring how intelligent systems can solve real-world problems.
 
